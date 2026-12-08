@@ -1,0 +1,29 @@
+# ---- 操作系统 ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---- 编辑器 / IDE ----
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*~
+
+# ---- 临时文件 ----
+*.tmp
+*.bak
+*.log
+~$*
+
+# ---- 依赖与构建产物 ----
+node_modules/
+dist/
+build/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
